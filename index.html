@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio of Abhijith M, AI and Machine Learning Engineer based in Kerala, India.">
+<title>Abhijith M — AI Engineer</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav" id="nav"><div class="wrap navin"><a class="brand" href="#home">Abhijith M<span style="color:var(--accent)">.</span></a><nav class="links" aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#writing">Writing</a><a href="#contact">Contact</a><a href="#contact">Resume</a></nav><button class="theme" id="theme" aria-label="Toggle dark mode">◐</button></div></header>
+<main>
+<div class="wrap hero" id="home"><div><div class="eyebrow">AI Engineer · Malappuram, Kerala</div><h1>Hi, I’m Abhijith.<br><span class="serif">I build intelligent systems.</span></h1><p class="lead">AI Engineer and Machine Learning Engineer exploring practical, reliable applications across machine learning, generative AI, and software engineering.</p><div class="actions"><a class="btn primary" href="#projects">View projects <span aria-hidden="true">↗</span></a><a class="btn" href="#contact">Resume <span aria-hidden="true">↗</span></a></div><div class="social"><a href="#contact">GitHub ↗</a><a href="#contact">LinkedIn ↗</a><a href="mailto:hello@example.com">Email ↗</a></div><p class="small">Availability: <span style="color:var(--accent)">Open to opportunities</span> · Edit this status in the future admin dashboard.</p></div><figure class="portrait"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=85" alt="Portrait placeholder; replace with Abhijith's photograph"><figcaption class="placeholder">PORTRAIT PLACEHOLDER — REPLACE WITH YOUR PHOTO</figcaption></figure></div>
+<section id="about"><div class="wrap"><div class="sectionhead"><div class="label">01 / About</div><h2>Curiosity, made<br>useful.</h2></div><div class="aboutgrid"><div class="label">BACKGROUND</div><p>I’m Abhijith M, an AI and Machine Learning Engineer based in Malappuram, Kerala. I’m interested in turning complex technical ideas into thoughtful, dependable software. My education includes a Bachelor of Computer Applications at Nehru Arts and Science College. This introduction is a starter draft; add your personal story, approach, goals, and interests when ready.</p></div><div class="aboutgrid" style="margin-top:30px"><div class="label">CURRENTLY EXPLORING</div><p>Generative AI, retrieval-augmented generation, agentic systems, computer vision, AI system architecture, and backend engineering.</p></div></div></section>
+<section id="projects"><div class="wrap"><div class="sectionhead"><div class="label">02 / Selected work</div><div><h2>Projects in progress.</h2><p>Editable draft entries. No completion claims or results are implied.</p></div></div><div class="project-list" id="project-list"></div></div></section>
+<section id="experience"><div class="wrap"><div class="sectionhead"><div class="label">03 / Background</div><h2>Education &<br>experience.</h2></div><div class="cols"><div><div class="label">EDUCATION</div><div class="lineitem"><h3>Bachelor of Computer Applications</h3><p>Nehru Arts and Science College</p><p>Dates and additional details — add when available.</p></div></div><div><div class="label">EXPERIENCE</div><div class="lineitem"><h3>Experience entries</h3><p>No work history supplied yet. Add verified roles, internships, or training here.</p></div></div></div></div></section>
+<section id="skills"><div class="wrap"><div class="sectionhead"><div class="label">04 / Interests</div><div><h2>Areas I’m exploring.</h2><p>These are professional interests, not proficiency ratings.</p></div></div><div class="skills"><span class="skill">Artificial Intelligence</span><span class="skill">Machine Learning</span><span class="skill">Deep Learning</span><span class="skill">Generative AI</span><span class="skill">RAG</span><span class="skill">Agentic AI</span><span class="skill">Computer Vision</span><span class="skill">AI Architecture</span><span class="skill">Backend Engineering</span></div></div></section>
+<section id="writing"><div class="wrap"><div class="sectionhead"><div class="label">05 / Writing</div><div><h2>Notes from the work.</h2><p>Articles and research notes will appear here when you have content to publish.</p></div></div><div class="lineitem"><h3>Writing archive</h3><p>No articles published yet.</p></div></div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div class="label">06 / Contact</div><h2>Let’s build something<br><span class="serif">meaningful.</span></h2><p>For collaborations, opportunities, or a good technical conversation.</p><a class="btn primary" href="mailto:hello@example.com">Email Abhijith ↗</a><p class="small">Replace hello@example.com and add verified GitHub, LinkedIn, and resume links before publishing.</p></div></div></section>
+</main><footer class="wrap"><span>© <span id="year"></span> Abhijith M</span><a href="#home">Back to top ↑</a><span>Personal portfolio · Content placeholders are clearly marked</span></footer>
+<script src="js/main.js"></script>
+</body>
+</html>
+
+<!-- IMPLEMENTATION PLAN / PRODUCTION HANDOFF
+This HTML is an initial visual prototype, not a complete production system. It intentionally does not claim a working private admin, database, authentication, uploads, analytics, or contact-message storage. Those require a Next.js/Supabase project and deployment configuration.
+
+Phase 1 — Plan and foundation
+- Create a Next.js App Router + TypeScript repository; define design tokens and reusable public/admin layouts.
+- Model profile, projects, project media/sections/architecture, skills/categories, certificates, education, experience, achievements, posts/tags, media, resumes, messages, analytics, changelog, and settings with UUID primary keys, foreign keys, created_at/updated_at, status and display_order as appropriate.
+- Add SQL migrations, indexes for published slugs/status/order and event dates, and seed only supplied personal information plus explicitly marked project drafts.
+
+Phase 2 — Public site
+- Build accessible, responsive sections and project slug pages; render only populated case-study sections.
+- Add themes, reduced-motion support, metadata, sitemap/robots, structured data, command palette, recruiter view, changelog, architecture interaction, and resume preview behind individually configurable settings.
+- Keep unprovided experience, certifications, social URLs, email, project results, and resume as empty/clearly marked content.
+
+Phase 3 — Backend/security
+- Configure Supabase Auth with signup disabled and an administrator provisioned out-of-band; enforce authorization in every server action/route handler, not just UI.
+- Use Zod validation, secure cookies, rate limits, sanitized Markdown, server-only service credentials, private storage for admin assets, and narrowly scoped public reads for published content. Apply and test RLS policies for every table and bucket.
+- Store contact submissions with server validation and rate limits; add email notifications only after provider credentials and consent/privacy details are configured.
+
+Phase 4 — Admin
+- Implement login and requested route groups; CRUD, drafts/publish/schedule/archive, previews, ordering, media usage checks, resume versions, message workflow, and settings. Add audit logging and confirmation for destructive actions.
+
+Phase 5 — Enhancements
+- Add architecture component metadata, recruiter summary, search/command palette, privacy-conscious event collection, and changelog. Make all optional features togglable in settings.
+
+Phase 6 — Verification/deploy
+- Add unit, integration, and Playwright coverage for auth, RLS, CRUD, uploads, forms, keyboard, and mobile layouts. Run accessibility checks and Lighthouse against the deployed build; report measured results only.
+- Deploy to Vercel with Supabase project URL/anon key and server-only secrets in environment settings. Use Supabase migration workflow, scheduled backups, and periodic restore tests. Document rollback and recovery steps in README.
+
+Suggested repository structure
+src/app/(site)/page.tsx
+src/app/projects/[slug]/page.tsx
+src/app/admin/(auth)/login/page.tsx
+src/app/admin/(dashboard)/{dashboard,profile,projects,certificates,skills,experience,education,blog,messages,media,resume,analytics,settings}/page.tsx
+src/app/api/{contact,events}/route.ts
+src/components/{site,admin,shared}/
+src/lib/{auth,supabase,validation,security,content,analytics}/
+supabase/migrations/
+supabase/seed.sql
+public/robots.txt
+README.md
+.env.example
+
+Required handoff files and real production implementation are not represented by this single-page prototype. Before launch, implement and test the backend/admin phases, supply real contact/social/resume assets, configure Supabase and deployment secrets, and verify policy behavior in a non-production environment.
+-->
